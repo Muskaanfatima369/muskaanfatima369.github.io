@@ -1,0 +1,787 @@
+:root {
+    --primary-green: #6EF3A5;
+    --text-light: #7D7E83;
+    --bg: #2D2E32;
+    --bg-dark: #25262A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: var(--bg-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--primary-green);
+    font-family: 'Brush Script MT', cursive;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary-green);
+}
+section {
+    min-height: 100vh;
+    padding: 120px 10% 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1, h2 {
+    color: var(--primary-green);
+    margin-bottom: 20px;
+}
+
+p {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 1.1rem;
+    max-width: 800px;
+}
+
+.primary {
+    color: var(--primary-green);
+}
+footer {
+    background-color: var(--bg-dark);
+    text-align: center;
+    padding: 15px;
+    color: var(--text-light);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+#home {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-content {
+    max-width: 600px;
+    text-align: left;
+}
+
+#first-name {
+    font-weight: 500;
+    letter-spacing: 8px;
+    font-size: 0.99rem;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#last-name {
+    font-weight: 700;
+    font-size: 3.5rem;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.skills-text,
+.skil_text {
+    font-family: 'Poppins', 'Montserrat', sans-serif;
+    font-weight: 400;
+    max-width: 620px;
+    margin-top: 24px;
+    padding: 22px 24px;
+    border-left: 3px solid var(--primary-green);
+    border-radius: 10px;
+    background: rgba(37, 38, 42, 0.78);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    color: #e9ecef;
+    font-size: 1.05rem;
+    font-weight: 400;
+    line-height: 1.9;
+    text-align: left;
+}
+
+.highlight {
+    color: var(--primary-green);
+    font-weight: 700;
+    white-space: nowrap;
+    text-shadow: 0 0 12px rgba(110, 243, 165, 0.18);
+}
+
+.profile-pic {
+    width: 200px;
+    height: 260px;
+    border-radius: 50%;
+    background-image: url(image/my\ pic.jpeg);
+    object-fit: cover;
+    border: 4px solid var(--primary-green);
+    box-shadow: 0 0 15px rgba(110, 243, 165, 0.4);
+}
+
+/* ---------- TECH PAGE SPECIFIC STYLES ---------- */
+#tech {
+    background-color: var(--bg-dark);
+}
+
+.myimages-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap; /* Allows images to wrap on smaller screens */
+}
+
+.myimages {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--primary-green);
+    box-shadow: 0 0 15px rgba(110, 243, 165, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.myimages:hover {
+    transform: scale(1.08);
+}
+
+/* ---------- PROJECTS PAGE SPECIFIC STYLES ---------- */
+.role-btn {
+    background-color: var(--primary-green);
+    color: #2D2E32;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+.role-btn:hover {
+    background-color: #57d68b;
+    transform: scale(1.05);
+}
+
+/* ---------- EDUCATION PAGE SPECIFIC STYLES ---------- */
+#education {
+    background-color: var(--bg-dark);
+}
+
+.video-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.video-container video {
+    max-width: 100%;
+    height: auto;
+    width: 500px;
+    border-radius: 10px;
+}
+
+.video-text {
+    max-width: 500px;
+    text-align: left;
+}
+/* ---------- STYLES FOR THE NEW TECH PAGE ---------- */
+
+#tech {
+    background-color: var(--bg-dark);
+}
+
+/* Subtitle style */
+#tech .subtitle {
+    max-width: 600px;
+    margin-bottom: 50px;
+    font-size: 1.2rem;
+}
+
+/* Grid container for the cards */
+.tech-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Allows cards to wrap to the next line on smaller screens */
+    gap: 30px; /* Space between cards */
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Individual card styling */
+.tech-card {
+    background-color: var(--bg);
+    border-radius: 10px;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    border-bottom: 4px solid transparent; /* A placeholder for the hover effect */
+    transition: transform 0.3s ease, border-bottom-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* The hover effect */
+.tech-card:hover {
+    transform: translateY(-10px); /* Lifts the card up slightly */
+    border-bottom-color: var(--primary-green); /* Adds the green accent border */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling for the icons */
+.tech-card i {
+    font-size: 4rem; /* Makes icons large */
+    color: var(--primary-green);
+    margin-bottom: 20px;
+}
+
+/* Styling for the card title */
+.tech-card h3 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+/* Styling for the card description */
+.tech-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-light);
+}
+/* ---------- STYLES FOR THE NEW PROJECTS PAGE ---------- */
+
+#projects {
+    background-color: var(--bg);
+}
+
+/* Subtitle for the section */
+#projects .subtitle {
+    max-width: 600px;
+    margin-bottom: 50px;
+    font-size: 1.2rem;
+}
+
+/* Grid container for project cards */
+.project-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Individual project card */
+.project-card {
+    background-color: var(--bg-dark);
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden; /* Ensures the image corners are rounded */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(110, 243, 165, 0.2);
+}
+
+/* Project image container */
+.project-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This makes the image cover the area without distortion */
+}
+
+/* Container for text content */
+.project-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows the content to fill the card height */
+    text-align: left;
+}
+
+.project-content h3 {
+    color: var(--primary-green);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.project-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    flex-grow: 1; /* Pushes the tags and links to the bottom */
+}
+
+/* Container for technology tags */
+.tech-tags {
+    margin: 20px 0 15px;
+}
+
+.tech-tag {
+    background-color: var(--bg);
+    color: var(--primary-green);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-block;
+    margin: 4px 4px 4px 0;
+}
+
+/* Links for code/demo */
+.project-links {
+    margin-top: auto; /* Pushes links to the very bottom of the card */
+}
+
+.project-btn {
+    background-color: var(--primary-green);
+    color: var(--bg-dark);
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.project-btn:hover {
+    background-color: #ffffff;
+}
+
+/* Style for disabled buttons (when no live demo is available) */
+.project-btn.disabled {
+    background-color: #4a4b50;
+    color: var(--text-light);
+    cursor: not-allowed;
+}
+
+.project-btn.disabled:hover {
+    background-color: #4a4b50;
+}
+
+/* ---------- DATA EXTRACTION PROJECT DETAIL ---------- */
+.project-detail {
+    min-height: 100vh;
+    padding: 110px 8% 100px;
+    align-items: stretch;
+}
+
+.project-back {
+    align-self: flex-start;
+    margin: 0 0 30px;
+}
+
+.project-detail-section {
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto 70px;
+    scroll-margin-top: 100px;
+    text-align: left;
+}
+
+.project-detail-section h1,
+.project-detail-section h2 {
+    text-align: left;
+}
+
+.code-preview {
+    overflow-x: auto;
+    margin-top: 25px;
+    padding: 24px;
+    border: 1px solid rgba(110, 243, 165, 0.25);
+    border-radius: 12px;
+    background: var(--bg-dark);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.code-preview pre {
+    margin: 0;
+    color: #dfe9e3;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.data-table-wrapper {
+    overflow-x: auto;
+    margin-top: 25px;
+    border-radius: 12px;
+    background: var(--bg-dark);
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid #414247;
+    text-align: left;
+}
+
+.data-table th {
+    color: var(--primary-green);
+    background: var(--bg);
+}
+
+.data-table td {
+    color: #e9ecef;
+}
+
+/* ---------- PROFESSIONAL EXPERIENCE STYLES ---------- */
+#experience {
+    min-height: 100vh;
+    padding: 110px 8% 100px;
+    background-color: var(--bg-dark);
+}
+
+.experience-timeline {
+    width: 100%;
+    max-width: 1050px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.experience-card {
+    padding: 30px;
+    border: 1px solid rgba(110, 243, 165, 0.18);
+    border-radius: 14px;
+    background: linear-gradient(145deg, var(--bg), var(--bg-dark));
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+.experience-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(125, 126, 131, 0.25);
+}
+
+.experience-heading h3 {
+    margin: 0 0 6px;
+    color: var(--primary-green);
+    font-size: 1.35rem;
+}
+
+.experience-location {
+    color: var(--text-light);
+    font-size: 0.92rem;
+}
+
+.experience-meta {
+    min-width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    color: var(--text-light);
+    font-size: 0.92rem;
+    text-align: right;
+}
+
+.experience-meta strong {
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.experience-list {
+    margin: 18px 0 0;
+    padding-left: 20px;
+}
+
+.experience-list li {
+    margin-bottom: 9px;
+    color: #dfe3e7;
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.experience-list li::marker {
+    color: var(--primary-green);
+}
+
+@media (max-width: 700px) {
+    .experience-heading {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .experience-meta {
+        min-width: 0;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .experience-card {
+        padding: 22px;
+    }
+}
+/* =========================================
+   ADD THIS TO THE BOTTOM OF YOUR CSS FILE
+   ========================================= */
+
+/* Fix for Active Link highlighting */
+nav ul li a.active {
+    color: var(--primary-green);
+    border-bottom: 2px solid var(--primary-green);
+}
+
+/* ---------- EDUCATION PAGE STYLES ---------- */
+
+.education-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    gap: 60px;
+}
+
+/* Video Styling */
+.edu-video-wrapper {
+    background-color: var(--bg);
+    padding: 20px;
+    border-radius: 15px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.edu-video-wrapper h3 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.video-frame video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    border: 2px solid var(--primary-green);
+}
+
+/* Timeline/Card Styling */
+.edu-timeline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.edu-card {
+    background-color: var(--bg);
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    transition: transform 0.3s ease, border 0.3s ease;
+    border: 1px solid transparent;
+    text-align: left;
+}
+
+.edu-card:hover {
+    transform: translateY(-5px);
+    border: 1px solid var(--primary-green);
+    box-shadow: 0 10px 30px rgba(110, 243, 165, 0.1);
+}
+
+.icon-box {
+    font-size: 2rem;
+    color: var(--primary-green);
+    min-width: 50px;
+}
+
+.edu-content h3 {
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.edu-year {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.edu-desc {
+    font-size: 0.95rem;
+    margin-top: 10px;
+}
+
+/* ---------- CONTACT PAGE STYLES ---------- */
+
+.contact-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    gap: 40px;
+}
+
+.contact-form-container {
+    background-color: var(--bg);
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: var(--primary-green);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input, 
+.form-group textarea {
+    background-color: var(--bg-dark);
+    border: 1px solid #444;
+    padding: 12px 15px;
+    border-radius: 5px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: var(--primary-green);
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.contact-btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+}
+
+.contact-btn.submit {
+    background-color: var(--primary-green);
+    color: var(--bg-dark);
+}
+
+.contact-btn.submit:hover {
+    background-color: #fff;
+}
+
+.contact-btn.cancel {
+    background-color: transparent;
+    border: 1px solid #ff5555;
+    color: #ff5555;
+}
+
+.contact-btn.cancel:hover {
+    background-color: #ff5555;
+    color: white;
+}
+
+.contact-info {
+    text-align: center;
+}
+
+.info-item {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.social-icon {
+    color: var(--text-light);
+    text-decoration: none;
+    border: 1px solid var(--text-light);
+    padding: 8px 20px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    color: var(--bg-dark);
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
